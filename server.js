@@ -6,7 +6,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-mongoose.connect("");
+mongoose.connect("mongodb+srv://tejaskyadaw_db_user:12345@cluster0.lr9zh1s.mongodb.net/");
 
 const User = mongoose.model("User", {
   name: String
